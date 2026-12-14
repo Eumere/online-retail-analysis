@@ -1,11 +1,3 @@
----
-
-## Business Recommendations
-- **Protect Core Revenue (A-Group & VIPs):** Maintain strict safety stock for the top ~21% of products (80% of revenue) and secure `Champion` & `Loyal_Customer` accounts (77.4% of tracked revenue) with priority fulfillment or volume pricing.
-- **Urgent Account Outreach (`Cant_Loose`):** Have sales reps directly contact the 69 lapsed high-value buyers (~£2,359 avg. spend, ~133 days inactive) with tailored restock offers—this is the highest-ROI retention target.
-- **Cut Dead Inventory (C-Group):** Audit the bottom 53% of SKUs generating under 5% of revenue; discontinue slow movers or clear them via bundles to lower holding costs.
-- **Prepare Early for Q4 Peak:** Scale warehouse stock and fulfillment capacity by late September to meet the Q4 wholesale surge peaking in November (~£1.42M).
-- **Cap Spend on `Hibernating`:** Avoid heavy marketing or sales effort on the 1,052 low-frequency inactive accounts; limit outreach to low-cost automated emails.
 
 # Online Retail Data Analysis (ABC/Pareto, Time Series & RFM)
 
@@ -44,6 +36,16 @@ Analyzed **4,320 active registered customers** (~£8.26M tracked net revenue; ~�
 - **Low ROI Segment:** `Hibernating` is the largest group (1,052 customers, avg. 213 days inactive, 1.2 orders) and does not justify heavy marketing spend.
 
 ![RFM Segment Revenue Distribution](Customer_Review_Graphic.png)
+
+---
+
+## Business Recommendations
+- **Protect Core Revenue (A-Group & VIPs):** Maintain strict safety stock for the top ~21% of products (80% of revenue) and secure `Champion` & `Loyal_Customer` accounts (77.4% of tracked revenue) with priority fulfillment or volume pricing.
+- **Urgent Account Outreach (`Cant_Loose`):** Have sales reps directly contact the 69 lapsed high-value buyers (~£2,359 avg. spend, ~133 days inactive) with tailored restock offers—this is the highest-ROI retention target.
+- **Cut Dead Inventory (C-Group):** Audit the bottom 53% of SKUs generating under 5% of revenue; discontinue slow movers or clear them via bundles to lower holding costs.
+- **Prepare Early for Q4 Peak:** Scale warehouse stock and fulfillment capacity by late September to meet the Q4 wholesale surge peaking in November (~£1.42M).
+- **Cap Spend on `Hibernating`:** Avoid heavy marketing or sales effort on the 1,052 low-frequency inactive accounts; limit outreach to low-cost automated emails.
+
 
 ---
 
